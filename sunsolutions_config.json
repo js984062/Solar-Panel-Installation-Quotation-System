@@ -1,0 +1,56 @@
+{
+    "precios": {
+        "panel": 2000.0,
+        "estructura_single_row": 1000.0,
+        "estructura_multirow": 2000.0,
+        "instalacion_single_row": 8600.0,
+        "instalacion_multirow": 9300.0,
+        "bateria_normal": 15000.0,
+        "bateria_inteligente": 35000.0
+    },
+    "inversores": {
+        "rango_1": {
+            "limite_kw": 3.0,
+            "precio": 7000.0
+        },
+        "rango_2": {
+            "limite_kw": 6.0,
+            "precio": 10500.0
+        },
+        "rango_3": {
+            "limite_kw": 10.0,
+            "precio": 15000.0
+        },
+        "rango_4": {
+            "limite_kw": 999.0,
+            "precio": 25000.0
+        }
+    },
+    "tarifas_cfe": {
+        "basico_limite": 75.0,
+        "basico_precio": 1.103,
+        "intermedio_limite": 100.0,
+        "intermedio_precio": 1.34,
+        "excedente_precio": 3.917,
+        "alto_consumo_limite": 1700.0,
+        "alto_consumo_precio": 5.787,
+        "alto_consumo_cargo_fijo": 282.0
+    },
+    "parametros_sistema": {
+        "eficiencia": 0.85,
+        "horas_luz_promedio": 5.0,
+        "inflacion_anual": 0.045,
+        "degradacion_panel": 0.006,
+        "degradacion_bateria_normal": 0.025,
+        "degradacion_bateria_inteligente": 0.015,
+        "ahorro_sistema_base": 0.65,
+        "ahorro_con_baterias": 0.88,
+        "ahorro_bateria_inteligente": 0.95
+    },
+    "validacion": {
+        "consumo_min": 25.0,
+        "consumo_max": 10000.0,
+        "capacidad_panel_min": 400.0,
+        "capacidad_panel_max": 630.0
+    }
+}
